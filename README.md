@@ -6,9 +6,9 @@ This repository contains only update metadata and installer assets. The applicat
 
 ## Latest Update
 
-- Version: 0.7.14
-- Release: https://github.com/836157055/AI_SFX_Manager_Releases/releases/tag/v0.7.14
-- Installer: https://github.com/836157055/AI_SFX_Manager_Releases/releases/download/v0.7.14/SFX-Reactor-v0.7.14-setup.exe
-- SHA256: `26cb2aa5ec412b2be73c03efc480c90b7a3403e2b9d67b0fac0989dcfebecbb2`
+- Version: 0.7.15
+- Release: https://github.com/836157055/AI_SFX_Manager_Releases/releases/tag/v0.7.15
+- Installer: https://github.com/836157055/AI_SFX_Manager_Releases/releases/download/v0.7.15/SFX-Reactor-v0.7.15-setup.exe
+- SHA256: `3a765e0e7e499e7b135b7aa8a0e590d3cb44adfe180a371b1f050619693e2dfc`
 
 The app can read `latest.json` or GitHub's public `releases/latest` API from this repository to check for updates.
